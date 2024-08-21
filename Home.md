@@ -5,7 +5,7 @@ This is a wiki containing documentation for B2D-Ventures web application project
 
 * [[Vision Statement]]
 
-* [Project proposal]()
+* [Project proposal](https://docs.google.com/document/d/18_K5tgaWDePJdtJtDh_gw_h2OKnytmF1ewhQSVlETy8/edit?usp=sharing)
 
 * [[User Stories]]
 
