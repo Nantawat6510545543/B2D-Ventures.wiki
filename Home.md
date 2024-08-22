@@ -3,8 +3,6 @@ This is a wiki containing documentation for B2D-Ventures web application project
 
 ## Documents
 
-* [[Vision Statement]]
-
 * [Project proposal](https://docs.google.com/document/d/18_K5tgaWDePJdtJtDh_gw_h2OKnytmF1ewhQSVlETy8/edit?usp=sharing)
 
 * [[User Stories]]
@@ -14,10 +12,6 @@ This is a wiki containing documentation for B2D-Ventures web application project
 * [[Development Plan]]
 
 * [[Project Model]]
-
-* [[Sequence Diagram]]
-
-* [[Coding standard]]
 
 * [Presentation Slide](https://www.canva.com/design/DAFv6ylFL-4/kFbMOuDSBYJjyXn7nF_erA/edit?utm_content=DAFv6ylFL-4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
