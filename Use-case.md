@@ -9,21 +9,25 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>(use case ID)</td>
+        <td>ACT01</td>
         <th>Use case Name</th>
-        <td>(use case Name)</td>
+        <td>Log-In</td>
     </tr>
     <tr>
         <th>Actor</th>
-        <td colspan="3"></td>
+        <td colspan="3">Customer</td>
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan="3"></td>
+        <td colspan="3">Customer Log-In for access to more functions of the application.</td>
     </tr>
     <tr>
         <th>Basic Flow</th>
-        <td colspan="3"></td>
+        <td colspan="3">
+            1. Customers click the Guest button in the top right.<br>
+            2. Customers enter their username and password.<br>
+            3. Customer click Log-In button. The system sends them to the main page with the username on the top right instead of guest.
+        </td>
     </tr>
 </table>
 
