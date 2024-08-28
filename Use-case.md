@@ -27,7 +27,6 @@
             1.Investors click the View Details button on the business in which they are interested. <br>
             2.The system sends them to the detail page of that business. <br>
             3.The investors view the details.
-            .... 
         </td>
     </tr>
 </table>
