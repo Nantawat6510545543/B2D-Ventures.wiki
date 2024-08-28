@@ -8,17 +8,12 @@
 
 ### Case 1
 
-| **Component** | **Description** |
-|---------------|-----------------|
-| **Title**     | [Title or casual description of Case 1] |
-| **Description** | [Casual explanation of the scenario or problem being addressed in Case 1] |
-
-### Case 2
-
-| **Component** | **Description** |
-|---------------|-----------------|
-| **Title**     | [Title or casual description of Case 2] |
-| **Description** | [Casual explanation of the scenario or problem being addressed in Case 2] |
+| **Use case ID** | [Enter Use Case ID] | **Use case Name** | [Enter Use Case Name] |
+|-----------------|---------------------|-------------------|-----------------------|
+| **Actor**       | [Enter Actor]       | **Description**   | [Enter Description]   |
+| **Basic Flow**  | 1. [Step 1]         |
+|                 | 2. [Step 2]         |
+|                 | 3. [Step 3]         |
 
 ---
 
