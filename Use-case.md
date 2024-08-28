@@ -15,26 +15,26 @@
 |                 | 2. [Step 2]         |
 |                 | 3. [Step 3]         |
 
-    <table>
-        <tr>
-            <th>Use case ID</th>
-            <td></td>
-            <th>Use case Name</th>
-            <td></td>
-        </tr>
-        <tr>
-            <th>Actor</th>
-            <td colspan="3"></td>
-        </tr>
-        <tr>
-            <th>Description</th>
-            <td colspan="3"></td>
-        </tr>
-        <tr>
-            <th>Basic Flow</th>
-            <td colspan="3"></td>
-        </tr>
-    </table>
+<table>
+    <tr>
+        <th>Use case ID</th>
+        <td></td>
+        <th>Use case Name</th>
+        <td></td>
+    </tr>
+    <tr>
+        <th>Actor</th>
+        <td colspan="3"></td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td colspan="3"></td>
+    </tr>
+    <tr>
+        <th>Basic Flow</th>
+        <td colspan="3"></td>
+    </tr>
+</table>
 ---
 
 ## Brief Use Cases
