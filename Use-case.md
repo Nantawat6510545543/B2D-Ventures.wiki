@@ -11,7 +11,7 @@
         <th>Use case ID</th>
         <td>B2D_C01</td>
         <th>Use case Name</th>
-        <td>View Business Details/td>
+        <td>View Business Details</td>
     </tr>
     <tr>
         <th>Actor</th>
