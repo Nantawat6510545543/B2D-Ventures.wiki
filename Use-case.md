@@ -6,21 +6,12 @@
 
 ## Casual Use Cases
 
-### Case 1
-
-| **Use case ID** | [Enter Use Case ID] | **Use case Name** | [Enter Use Case Name] |
-|-----------------|---------------------|-------------------|-----------------------|
-| **Actor**       | [Enter Actor]       | **Description**   | [Enter Description]   |
-| **Basic Flow**  | 1. [Step 1]         |
-|                 | 2. [Step 2]         |
-|                 | 3. [Step 3]         |
-
 <table>
     <tr>
         <th>Use case ID</th>
-        <td></td>
+        <td>(use case ID)</td>
         <th>Use case Name</th>
-        <td></td>
+        <td>(use case Name)</td>
     </tr>
     <tr>
         <th>Actor</th>
