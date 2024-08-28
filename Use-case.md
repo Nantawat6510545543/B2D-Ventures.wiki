@@ -38,7 +38,7 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>(use case ID)</td>
+        <td>B2D_B01</td>
         <th>Use case Name</th>
         <td>(use case Name)</td>
     </tr>
@@ -71,7 +71,7 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>(use case ID)</td>
+        <td>B2D_F01</td>
         <th>Use case Name</th>
         <td>(use case Name)</td>
     </tr>
