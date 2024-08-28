@@ -4,21 +4,45 @@
 
 # Use Cases Overview
 
-## Brief Use Cases
+## Casual Use Cases
 
 ### Case 1
 
 | **Component** | **Description** |
 |---------------|-----------------|
-| **Title**     | [Title or brief description of Case 1] |
-| **Description** | [Brief explanation of the scenario or problem being addressed in Case 1] |
+| **Title**     | [Title or casual description of Case 1] |
+| **Description** | [Casual explanation of the scenario or problem being addressed in Case 1] |
 
 ### Case 2
 
 | **Component** | **Description** |
 |---------------|-----------------|
-| **Title**     | [Title or brief description of Case 2] |
-| **Description** | [Brief explanation of the scenario or problem being addressed in Case 2] |
+| **Title**     | [Title or casual description of Case 2] |
+| **Description** | [Casual explanation of the scenario or problem being addressed in Case 2] |
+
+---
+
+## Brief Use Cases
+
+### Case 1
+
+| **Component**    | **Description** |
+|------------------|-----------------|
+| **Title**        | [Title of Case 1] |
+| **Description**  | [A concise explanation of what the use case is about, outlining the main scenario or problem it addresses.] |
+| **Actors**       | [List of primary and secondary actors involved in Case 1.] |
+| **Trigger**      | [What initiates the use case?] |
+| **Outcome**      | [The expected result or goal of the use case.] |
+
+### Case 2
+
+| **Component**    | **Description** |
+|------------------|-----------------|
+| **Title**        | [Title of Case 2] |
+| **Description**  | [A concise explanation of what the use case is about, outlining the main scenario or problem it addresses.] |
+| **Actors**       | [List of primary and secondary actors involved in Case 2.] |
+| **Trigger**      | [What initiates the use case?] |
+| **Outcome**      | [The expected result or goal of the use case.] |
 
 ---
 
@@ -47,3 +71,4 @@
 | **Postconditions**      | [What will be true after the use case completes successfully?] |
 | **Main Success Scenario** | [Step-by-step description of how the use case unfolds successfully.] |
 | **Extensions**          | [Possible variations or exceptions that could occur.] |
+
