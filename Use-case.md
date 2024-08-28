@@ -9,24 +9,25 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>ACT01</td>
+        <td>B2D_C01</td>
         <th>Use case Name</th>
-        <td>Log-In</td>
+        <td>View Business Details/td>
     </tr>
     <tr>
         <th>Actor</th>
-        <td colspan="3">Customer</td>
+        <td colspan="3">Investor</td>
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan="3">Customer Log-In for access to more functions of the application.</td>
+        <td colspan="3">Investor view the details of a business for useful information. </td>
     </tr>
     <tr>
         <th>Basic Flow</th>
         <td colspan="3">
-            1. Customers click the Guest button in the top right.<br>
-            2. Customers enter their username and password.<br>
-            3. Customer click Log-In button. The system sends them to the main page with the username on the top right instead of guest.
+            1.Investors click the View Details button on the business in which they are interested. <br>
+            2.The system sends them to the detail page of that business. <br>
+            3.The investors view the details.
+            .... 
         </td>
     </tr>
 </table>
