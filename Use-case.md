@@ -30,51 +30,78 @@
 
 ## Brief Use Cases
 
-### Case 1
-
-| **Component**    | **Description** |
-|------------------|-----------------|
-| **Title**        | [Title of Case 1] |
-| **Description**  | [A concise explanation of what the use case is about, outlining the main scenario or problem it addresses.] |
-| **Actors**       | [List of primary and secondary actors involved in Case 1.] |
-| **Trigger**      | [What initiates the use case?] |
-| **Outcome**      | [The expected result or goal of the use case.] |
-
-### Case 2
-
-| **Component**    | **Description** |
-|------------------|-----------------|
-| **Title**        | [Title of Case 2] |
-| **Description**  | [A concise explanation of what the use case is about, outlining the main scenario or problem it addresses.] |
-| **Actors**       | [List of primary and secondary actors involved in Case 2.] |
-| **Trigger**      | [What initiates the use case?] |
-| **Outcome**      | [The expected result or goal of the use case.] |
+<table>
+    <tr>
+        <th>Use case ID</th>
+        <td>(use case ID)</td>
+        <th>Use case Name</th>
+        <td>(use case Name)</td>
+    </tr>
+    <tr>
+        <th>Actor</th>
+        <td colspan="3"></td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td colspan="3"></td>
+    </tr>
+    <tr>
+        <th>Basic Flow</th>
+        <td colspan="3"></td>
+    </tr>
+    <tr>
+        <th>Alternative Scenario</th>
+        <td colspan="3"></td>
+    </tr>
+    <tr>
+        <th>Alternative Flow</th>
+        <td colspan="3"></td>
+    </tr>
+</table>
 
 ---
 
 ## Fully Dressed Use Cases
 
-### Case 1
+<table>
+    <tr>
+        <th>Use case ID</th>
+        <td>(use case ID)</td>
+        <th>Use case Name</th>
+        <td>(use case Name)</td>
+    </tr>
+    <tr>
+        <th>Primary Actor</th>
+        <td colspan="3"></td>
+    </tr>
+    <tr>
+        <th>Stakeholder and interests</th>
+        <td colspan="3"></td>
+    </tr>
+    <tr>
+        <th>Preconditions</th>
+        <td colspan="3"></td>
+    </tr>
+    <tr>
+        <th>Postconditions</th>
+        <td colspan="3"></td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td colspan="3"></td>
+    </tr>
+    <tr>
+        <th>Basic Flow</th>
+        <td colspan="3"></td>
+    </tr>
+    <tr>
+        <th>Alternative Scenario</th>
+        <td colspan="3"></td>
+    </tr>
+    <tr>
+        <th>Alternative Flow</th>
+        <td colspan="3"></td>
+    </tr>
+</table>
 
-| **Component**           | **Details**                                    |
-|-------------------------|------------------------------------------------|
-| **Title**               | [Title or detailed description of Case 1]      |
-| **Primary Actor**       | [Who is the main user involved?]               |
-| **Goal**                | [What does the actor want to achieve?]         |
-| **Preconditions**       | [What needs to be true before this use case starts?] |
-| **Postconditions**      | [What will be true after the use case completes successfully?] |
-| **Main Success Scenario** | [Step-by-step description of how the use case unfolds successfully.] |
-| **Extensions**          | [Possible variations or exceptions that could occur.] |
-
-### Case 2
-
-| **Component**           | **Details**                                    |
-|-------------------------|------------------------------------------------|
-| **Title**               | [Title or detailed description of Case 2]      |
-| **Primary Actor**       | [Who is the main user involved?]               |
-| **Goal**                | [What does the actor want to achieve?]         |
-| **Preconditions**       | [What needs to be true before this use case starts?] |
-| **Postconditions**      | [What will be true after the use case completes successfully?] |
-| **Main Success Scenario** | [Step-by-step description of how the use case unfolds successfully.] |
-| **Extensions**          | [Possible variations or exceptions that could occur.] |
 
