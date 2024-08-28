@@ -26,6 +26,7 @@
         <td colspan="3"></td>
     </tr>
 </table>
+
 ---
 
 ## Brief Use Cases
@@ -47,6 +48,8 @@
     </tr>
     <tr>
         <th>Basic Flow</th>
+        <td rowspan=2>L2 Name A</td>
+        <td rowspan=2>L2 Name A</td>
         <td colspan="3"></td>
     </tr>
     <tr>
