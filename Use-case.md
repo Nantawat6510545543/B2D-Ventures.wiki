@@ -47,9 +47,11 @@
         <td colspan="3"></td>
     </tr>
     <tr>
-        <td rowspan=2>L2 Name A</td>
-        <td rowspan=2>L2 Name A</td>
-        <th>Basic Flow</th>
+        <th rowspan=8>Basic Flow</th>
+        <td rowspan=2>1</td>
+        <td rowspan=2>2</td>
+        <td rowspan=2>3</td>
+        <td rowspan=2>4</td>
         <td colspan="3"></td>
     </tr>
     <tr>
