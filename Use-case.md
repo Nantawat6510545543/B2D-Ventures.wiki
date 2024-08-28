@@ -81,7 +81,7 @@
     </tr>
     <tr>
         <th>Stakeholder and interests</th>
-        <td colspan="3">Customer, Administrator</td>
+        <td colspan="3">Business Owner, Administrator</td>
     </tr>
     <tr>
         <th>Preconditions</th>
