@@ -47,9 +47,9 @@
         <td colspan="3"></td>
     </tr>
     <tr>
+        <td rowspan=2>L2 Name A</td>
+        <td rowspan=2>L2 Name A</td>
         <th>Basic Flow</th>
-        <td rowspan=2>L2 Name A</td>
-        <td rowspan=2>L2 Name A</td>
         <td colspan="3"></td>
     </tr>
     <tr>
