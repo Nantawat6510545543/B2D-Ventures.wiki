@@ -7,6 +7,8 @@ This is a wiki containing documentation for B2D-Ventures web application project
 
 * [[User Stories]]
 
+* [[Use case diagram]]
+
 * [[Requirements]]
 
 * [[Development Plan]]
