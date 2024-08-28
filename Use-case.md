@@ -47,11 +47,7 @@
         <td colspan="3"></td>
     </tr>
     <tr>
-        <th rowspan=8>Basic Flow</th>
-        <td rowspan=2>1</td>
-        <td rowspan=2>2</td>
-        <td rowspan=2>3</td>
-        <td rowspan=2>4</td>
+        <th>Basic Flow</th>
         <td colspan="3"></td>
     </tr>
     <tr>
