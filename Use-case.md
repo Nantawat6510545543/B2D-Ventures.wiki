@@ -38,29 +38,53 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>B2D_B01</td>
+        <td>ACT04</td>
         <th>Use case Name</th>
-        <td>(use case Name)</td>
+        <td>Search</td>
     </tr>
     <tr>
         <th>Actor</th>
-        <td colspan="3"></td>
+        <td colspan="3">Investor</td>
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan="3"></td>
+        <td colspan="3">Investors search for a specific business.</td>
     </tr>
     <tr>
-        <th>Basic Flow</th>
-        <td colspan="3"></td>
+        <th rowspan="2">Basic Flow</th>
+        <th>Actor</th>
+        <th colspan="2">System</th>
+    </tr>
+    <tr>
+        <td>
+            1. The investor clicks the search criteria box and selects the title.<br>
+            2. The investor clicks the search box and types the name of the business.<br>
+            3. The investor clicks the submit button.
+        </td>
+        <td colspan="2">
+            4. The system finds the business name using the investor's key.<br>
+            5. The system sends all the businesses that match the name to the main page.
+        </td>
     </tr>
     <tr>
         <th>Alternative Scenario</th>
-        <td colspan="3"></td>
+        <td colspan="3">Investors search for a business that does not exist or is not yet published.</td>
     </tr>
     <tr>
-        <th>Alternative Flow</th>
-        <td colspan="3"></td>
+        <th rowspan="2">Alternative Flow</th>
+        <th>Actor</th>
+        <th colspan="2">System</th>
+    </tr>
+    <tr>
+        <td>
+            1. The investor clicks the search criteria box and selects the title.<br>
+            2. The investor clicks the search box and types the name of the business.<br>
+            3. The investor clicks the submit button.
+        </td>
+        <td colspan="2">
+            4. The system finds the business name by the investor's key but finds nothing.<br>
+            5. The system sends a message to tell the investor that there is no business available.
+        </td>
     </tr>
 </table>
 
