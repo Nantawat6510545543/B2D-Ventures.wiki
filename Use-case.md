@@ -73,11 +73,11 @@
         <th>Use case ID</th>
         <td>ACT05</td>
         <th>Use case Name</th>
-        <td>Create Activity</td>
+        <td>Create Business</td>
     </tr>
     <tr>
         <th>Primary Actor</th>
-        <td colspan="3">Activity Organizer</td>
+        <td colspan="3">Business Owner</td>
     </tr>
     <tr>
         <th>Stakeholder and interests</th>
@@ -85,15 +85,15 @@
     </tr>
     <tr>
         <th>Preconditions</th>
-        <td colspan="3">- Activity Organizer must Log-In.</td>
+        <td colspan="3">- Business Owner must Log-In.</td>
     </tr>
     <tr>
         <th>Postconditions</th>
-        <td colspan="3">- Activity should be created and saved in the database.</td>
+        <td colspan="3">- Business should be created and saved in the database.</td>
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan="3">An Activity Organizer creates an activity.</td>
+        <td colspan="3">A Business Owner creates a business.</td>
     </tr>
     <tr>
         <th rowspan="2">Basic Flow</th>
@@ -102,20 +102,20 @@
     </tr>
     <tr>
         <td>
-            1. They click the Create New Activity button.<br>
-            2. They fill the activity details including picture and select tags.<br>
+            1. They click the Create New Business button.<br>
+            2. They fill the business details including picture and select tags.<br>
             3. They click the create button.
         </td>
         <td colspan="2">
-            1.1 The system sends them to create an activity page.<br>
+            1.1 The system sends them to create a business page.<br>
             1.2 The system shows the information field that they need to fill.<br>
-            3.1 The system saves the activity into the database.<br>
+            3.1 The system saves the business into the database.<br>
             3.2 The system sends them to the main page and sends a confirmation message.
         </td>
     </tr>
     <tr>
         <th>Alternative Scenario</th>
-        <td colspan="3">An Activity Organizer creates an activity but forgets to fill in some important information.</td>
+        <td colspan="3">A Business Owner creates a business but forgets to fill in some important information.</td>
     </tr>
     <tr>
         <th rowspan="2">Alternative Flow</th>
@@ -124,20 +124,21 @@
     </tr>
     <tr>
         <td>
-            1. They click the Create New Activity button.<br>
-            2. They fill the activity details including picture and select tags but forget to put the owner of the activity.<br>
+            1. They click the Create New Business button.<br>
+            2. They fill the business details including picture and select tags but forget to put the owner of the business.<br>
             3. They click the create button.<br>
             4. They go back and fill in the owner field.<br>
             5. They click the create button.
         </td>
         <td colspan="2">
-            1.1 The system sends them to create an activity page.<br>
+            1.1 The system sends them to create a business page.<br>
             1.2 The system shows the information field that they need to fill.<br>
             3.1 The system denies the creation and sends a message to inform them to fill the field.<br>
-            5.1 The system saves the activity into the database.<br>
+            5.1 The system saves the business into the database.<br>
             5.2 The system sends them to the main page and sends a confirmation message.
         </td>
     </tr>
 </table>
+
 
 
