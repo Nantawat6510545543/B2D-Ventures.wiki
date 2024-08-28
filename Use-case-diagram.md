@@ -1,1 +1,1 @@
-![Use case diagram](https://github.com/user-attachments/assets/74a0834e-44db-422c-8ac6-cacdb85c08bd)
+![Use case diagram (1)](https://github.com/user-attachments/assets/06d5b307-f724-4b5c-919b-f93665873cfb)
