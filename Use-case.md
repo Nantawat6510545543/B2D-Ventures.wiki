@@ -38,7 +38,7 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>ACT04</td>
+        <td>B2D_B01</td>
         <th>Use case Name</th>
         <td>Search</td>
     </tr>
@@ -95,7 +95,7 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>ACT05</td>
+        <td>B2D_F01</td>
         <th>Use case Name</th>
         <td>Create Business</td>
     </tr>
