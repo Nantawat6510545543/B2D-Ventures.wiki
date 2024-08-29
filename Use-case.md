@@ -31,6 +31,126 @@
     </tr>
 </table>
 
+<table>
+    <tr>
+        <th>Use case ID</th>
+        <td>B2D_C02</td>
+    </tr>
+    <tr>
+        <th>Use case Name</th>
+        <td>Pledge Funds</td>
+    </tr>
+    <tr>
+        <th>Actor</th>
+        <td>Investor</td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td>Investors pledge funds to a business they are interested in.</td>
+    </tr>
+    <tr>
+        <th>Basic Flow</th>
+        <td>
+            <ol>
+                <li>Investors select the business they want to support.</li>
+                <li>The system displays the funding options.</li>
+                <li>Investors enter the amount they wish to pledge and confirm the transaction.</li>
+                <li>The system processes the pledge and updates the funding progress of the business.</li>
+            </ol>
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th>Use case ID</th>
+        <td>B2D_C03</td>
+    </tr>
+    <tr>
+        <th>Use case Name</th>
+        <td>Manage Investments</td>
+    </tr>
+    <tr>
+        <th>Actor</th>
+        <td>Investor</td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td>Investors view and manage their active investments on the platform.</td>
+    </tr>
+    <tr>
+        <th>Basic Flow</th>
+        <td>
+            <ol>
+                <li>Investors navigate to the "Manage Investments" section.</li>
+                <li>The system displays a list of active investments.</li>
+                <li>Investors select an investment to view details, update preferences, or withdraw funds.</li>
+                <li>The system saves any changes and updates the investor’s account.</li>
+            </ol>
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th>Use case ID</th>
+        <td>B2D_C04</td>
+    </tr>
+    <tr>
+        <th>Use case Name</th>
+        <td>Track Funding Progress</td>
+    </tr>
+    <tr>
+        <th>Actor</th>
+        <td>Business Owner</td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td>Business owners track the progress of funding for their business.</td>
+    </tr>
+    <tr>
+        <th>Basic Flow</th>
+        <td>
+            <ol>
+                <li>Business owners log into their account.</li>
+                <li>The system displays the current funding status of their business.</li>
+                <li>Business owners view detailed progress reports, including pledges received and remaining targets.</li>
+                <li>The system provides insights and recommendations for achieving funding goals.</li>
+            </ol>
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th>Use case ID</th>
+        <td>B2D_C05</td>
+    </tr>
+    <tr>
+        <th>Use case Name</th>
+        <td>Manage User Accounts</td>
+    </tr>
+    <tr>
+        <th>Actor</th>
+        <td>Admin</td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td>Admin manages user accounts on the platform.</td>
+    </tr>
+    <tr>
+        <th>Basic Flow</th>
+        <td>
+            <ol>
+                <li>Admin logs into the admin panel.</li>
+                <li>The system displays a list of all user accounts.</li>
+                <li>Admin selects a user account to view details, update information, or suspend the account.</li>
+                <li>The system saves the changes and sends a notification to the affected user.</li>
+            </ol>
+        </td>
+    </tr>
+</table>
+
 ---
 
 ## Brief Use Cases
