@@ -109,11 +109,11 @@
     </tr>
     <tr>
         <th>Preconditions</th>
-        <td colspan="3">- Business Owner must Log-In.</td>
+        <td colspan="3">Business Owner must Log-In.</td>
     </tr>
     <tr>
         <th>Postconditions</th>
-        <td colspan="3">- Business should be created and saved in the database.</td>
+        <td colspan="3">Business should be created and saved in the database.</td>
     </tr>
     <tr>
         <th>Description</th>
