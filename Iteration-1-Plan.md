@@ -18,10 +18,19 @@ This iteration aims to Initialize everything start with planning the Project, cr
 
 # Retrospective
 ## What went right?
+- No technical difficulty 
+- TBA
+- TBA
 
 ## What went wrong?
+- The project is bit behind schedule
+- Lack of presentation material, only have the website to present (don't have enough resources)
+- TBA
 
 ## What to do to improve?
+- TBA
+- TBA
+- TBA
 
 # Tasks
 All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/Nantawat6510545543/projects/4/views/1).
