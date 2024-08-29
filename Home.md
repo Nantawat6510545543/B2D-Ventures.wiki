@@ -9,6 +9,8 @@ This is a wiki containing documentation for B2D-Ventures web application project
 
 * [[Use case]]
 
+* [[ER diagram]]
+
 * [[Requirements]]
 
 * [[Development Plan]]
