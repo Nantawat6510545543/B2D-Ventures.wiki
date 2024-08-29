@@ -105,15 +105,15 @@
     </tr>
     <tr>
         <th>Stakeholder and interests</th>
-        <td colspan="3">Customer, Administrator</td>
+        <td colspan="3">Business Owner, Administrator</td>
     </tr>
     <tr>
         <th>Preconditions</th>
-        <td colspan="3">- Business Owner must Log-In.</td>
+        <td colspan="3">Business Owner must Log-In.</td>
     </tr>
     <tr>
         <th>Postconditions</th>
-        <td colspan="3">- Business should be created and saved in the database, pending admin approval.</td>
+        <td colspan="3">Business should be created and saved in the database, pending admin approval.</td>
     </tr>
     <tr>
         <th>Description</th>
