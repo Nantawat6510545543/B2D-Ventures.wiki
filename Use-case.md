@@ -95,7 +95,7 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>B2D_F01</td>
+        <td>ACT05</td>
         <th>Use case Name</th>
         <td>Create Business</td>
     </tr>
@@ -105,19 +105,19 @@
     </tr>
     <tr>
         <th>Stakeholder and interests</th>
-        <td colspan="3">Business Owner, Administrator</td>
+        <td colspan="3">Customer, Administrator</td>
     </tr>
     <tr>
         <th>Preconditions</th>
-        <td colspan="3">Business Owner must Log-In.</td>
+        <td colspan="3">- Business Owner must Log-In.</td>
     </tr>
     <tr>
         <th>Postconditions</th>
-        <td colspan="3">Business should be created and saved in the database.</td>
+        <td colspan="3">- Business should be created and saved in the database, pending admin approval.</td>
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan="3">A Business Owner creates a business.</td>
+        <td colspan="3">A Business Owner creates a business, which must be approved by an admin.</td>
     </tr>
     <tr>
         <th rowspan="2">Basic Flow</th>
@@ -127,14 +127,16 @@
     <tr>
         <td>
             1. They click the Create New Business button.<br>
-            2. They fill the business details including picture and select tags.<br>
+            2. They fill in the business details, including a picture and selecting tags.<br>
             3. They click the create button.
         </td>
         <td colspan="2">
             1.1 The system sends them to create a business page.<br>
-            1.2 The system shows the information field that they need to fill.<br>
+            1.2 The system shows the information fields that they need to fill.<br>
             3.1 The system saves the business into the database.<br>
-            3.2 The system sends them to the main page and sends a confirmation message.
+            3.2 The system notifies the admin for approval.<br>
+            3.3 The admin reviews and approves the business.<br>
+            3.4 The system makes the business live and sends a confirmation message to the Business Owner.
         </td>
     </tr>
     <tr>
@@ -149,20 +151,22 @@
     <tr>
         <td>
             1. They click the Create New Business button.<br>
-            2. They fill the business details including picture and select tags but forget to put the owner of the business.<br>
+            2. They fill in the business details, including a picture and selecting tags, but forget to put the owner of the business.<br>
             3. They click the create button.<br>
             4. They go back and fill in the owner field.<br>
-            5. They click the create button.
+            5. They click the create button again.
         </td>
         <td colspan="2">
             1.1 The system sends them to create a business page.<br>
-            1.2 The system shows the information field that they need to fill.<br>
-            3.1 The system denies the creation and sends a message to inform them to fill the field.<br>
-            5.1 The system saves the business into the database.<br>
-            5.2 The system sends them to the main page and sends a confirmation message.
+            1.2 The system shows the information fields that they need to fill.<br>
+            3.1 The system denies the creation and sends a message to inform them to fill in the field.<br>
+            5.1 The system saves the business into the database, pending admin approval.<br>
+            5.2 The admin reviews and approves the business.<br>
+            5.3 The system makes the business live and sends a confirmation message to the Business Owner.
         </td>
     </tr>
 </table>
+
 
 
 
