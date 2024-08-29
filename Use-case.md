@@ -96,15 +96,15 @@
     </tr>
     <tr>
         <th>Actor</th>
-        <td>Business Owner</td>
+        <td colspan="3">Business Owner</td>
     </tr>
     <tr>
         <th>Description</th>
-        <td>Business owners track the progress of funding for their business.</td>
+        <td colspan="3">Business owners track the progress of funding for their business.</td>
     </tr>
     <tr>
         <th>Basic Flow</th>
-        <td>
+        <td colspan="3">
             <ol>
                 <li>Business owners log into their account.</li>
                 <li>The system displays the current funding status of their business.</li>
@@ -128,11 +128,11 @@
     </tr>
     <tr>
         <th>Description</th>
-        <td>Admin manages user accounts on the platform.</td>
+        <td colspan="3">Admin manages user accounts on the platform.</td>
     </tr>
     <tr>
         <th>Basic Flow</th>
-        <td>
+        <td colspan="3">
             <ol>
                 <li>Admin logs into the admin panel.</li>
                 <li>The system displays a list of all user accounts.</li>
