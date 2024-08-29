@@ -40,15 +40,15 @@
     </tr>
     <tr>
         <th>Actor</th>
-        <td>Investor</td>
+        <td colspan="3">Investor</td>
     </tr>
     <tr>
         <th>Description</th>
-        <td>Investors pledge funds to a business they are interested in.</td>
+        <td colspan="3">Investors pledge funds to a business they are interested in.</td>
     </tr>
     <tr>
         <th>Basic Flow</th>
-        <td>
+        <td colspan="3">
             <ol>
                 <li>Investors select the business they want to support.</li>
                 <li>The system displays the funding options.</li>
@@ -68,15 +68,15 @@
     </tr>
     <tr>
         <th>Actor</th>
-        <td>Investor</td>
+        <td colspan="3">Investor</td>
     </tr>
     <tr>
         <th>Description</th>
-        <td>Investors view and manage their active investments on the platform.</td>
+        <td colspan="3">Investors view and manage their active investments on the platform.</td>
     </tr>
     <tr>
         <th>Basic Flow</th>
-        <td>
+        <td colspan="3">
             <ol>
                 <li>Investors navigate to the "Manage Investments" section.</li>
                 <li>The system displays a list of active investments.</li>
