@@ -35,8 +35,6 @@
     <tr>
         <th>Use case ID</th>
         <td>B2D_C02</td>
-    </tr>
-    <tr>
         <th>Use case Name</th>
         <td>Pledge Funds</td>
     </tr>
@@ -65,8 +63,6 @@
     <tr>
         <th>Use case ID</th>
         <td>B2D_C03</td>
-    </tr>
-    <tr>
         <th>Use case Name</th>
         <td>Manage Investments</td>
     </tr>
@@ -95,8 +91,6 @@
     <tr>
         <th>Use case ID</th>
         <td>B2D_C04</td>
-    </tr>
-    <tr>
         <th>Use case Name</th>
         <td>Track Funding Progress</td>
     </tr>
@@ -125,8 +119,6 @@
     <tr>
         <th>Use case ID</th>
         <td>B2D_C05</td>
-    </tr>
-    <tr>
         <th>Use case Name</th>
         <td>Manage User Accounts</td>
     </tr>
