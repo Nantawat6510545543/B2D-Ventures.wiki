@@ -124,7 +124,7 @@
     </tr>
     <tr>
         <th>Actor</th>
-        <td>Admin</td>
+        <td colspan="3">Admin</td>
     </tr>
     <tr>
         <th>Description</th>
