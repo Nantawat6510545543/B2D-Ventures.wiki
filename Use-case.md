@@ -500,11 +500,11 @@
     </tr>
     <tr>
         <th>Postconditions</th>
-        <td colspan="3">The investment is processed, the startup’s funding progress is updated, and the investor’s portfolio reflects the new investment, including any platform fees.</td>
+        <td colspan="3">The investment is processed, the startup’s funding progress is updated, and the investor’s portfolio reflects the new investment.</td>
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan="3">An investor pledges or invests funds in a startup while understanding platform fees (such as a 3% fee). The process involves selecting a startup, reviewing the investment details, entering the amount to invest, and confirming the transaction.</td>
+        <td colspan="3">An investor pledges or invests funds in a startup. The process involves selecting a startup, reviewing the investment details, entering the amount to invest, and confirming the transaction.</td>
     </tr>
     <tr>
         <th rowspan="2">Basic Flow</th>
