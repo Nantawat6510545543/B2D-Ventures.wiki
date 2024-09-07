@@ -533,6 +533,98 @@
     </tr>
 </table>
 
-
-
-
+<table>
+    <tr>
+        <th>Use case ID</th>
+        <td>B2D_C02</td>
+        <th>Use case Name</th>
+        <td>Pledge Funds</td>
+    </tr>
+    <tr>
+        <th>Primary Actor</th>
+        <td colspan="3">Investor</td>
+    </tr>
+    <tr>
+        <th>Stakeholder and interests</th>
+        <td colspan="3">Investor, Business Owner, Administrator</td>
+    </tr>
+    <tr>
+        <th>Preconditions</th>
+        <td colspan="3">Investor must be logged in and have completed KYC verification. The business must have an active funding campaign.</td>
+    </tr>
+    <tr>
+        <th>Postconditions</th>
+        <td colspan="3">Pledge is recorded, investor’s balance is updated, business funding progress is updated, and admin is notified.</td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td colspan="3">An investor pledges funds to a business that they are interested in. The pledge process involves selecting a business, entering the pledge amount, and confirming the transaction.</td>
+    </tr>
+    <tr>
+        <th rowspan="2">Basic Flow</th>
+        <th>Actor</th>
+        <th colspan="2">System</th>
+    </tr>
+    <tr>
+        <td>
+            1. The investor navigates to the funding section.<br>
+            2. They select the business they want to invest in.<br>
+            3. They click the "Pledge Funds" button.<br>
+            4. They enter the pledge amount or select a funding tier.<br>
+            5. They click the "Next" button to proceed.<br>
+            6. They review and confirm the pledge.<br>
+            7. They receive a confirmation message.<br>
+            8. They can view the pledge in the "My Investments" section.
+        </td>
+        <td colspan="2">
+            1.1 The system displays a list of businesses raising capital.<br>
+            2.1 The system shows detailed business information.<br>
+            3.1 The system displays a pledge form.<br>
+            4.1 The system validates the pledge amount.<br>
+            5.1 The system checks the investor’s available funds.<br>
+            6.1 The system processes the pledge and updates the investor’s balance.<br>
+            7.1 The system updates the business’s funding progress.<br>
+            7.2 The system sends a confirmation notification to the investor and the administrator.
+        </td>
+    </tr>
+    <tr>
+        <th>Alternative Scenario</th>
+        <td colspan="3">An investor tries to pledge more than their available funds or below the minimum requirement.</td>
+    </tr>
+    <tr>
+        <th rowspan="2">Alternative Flow</th>
+        <th>Actor</th>
+        <th colspan="2">System</th>
+    </tr>
+    <tr>
+        <td>
+            1. The investor enters an invalid pledge amount.<br>
+            2. They revise the amount.<br>
+            3. They confirm the revised pledge.
+        </td>
+        <td colspan="2">
+            1.1 The system detects an invalid amount and displays an error.<br>
+            2.1 The system revalidates the revised pledge.<br>
+            3.1 The system processes the revised pledge and updates the business funding progress.
+        </td>
+    </tr>
+    <tr>
+        <th>Alternative Scenario</th>
+        <td colspan="3">Investor cancels the pledge before confirming.</td>
+    </tr>
+    <tr>
+        <th rowspan="2">Alternative Flow</th>
+        <th>Actor</th>
+        <th colspan="2">System</th>
+    </tr>
+    <tr>
+        <td>
+            1. The investor starts the pledge process.<br>
+            2. They decide to cancel before confirming.
+        </td>
+        <td colspan="2">
+            1.1 The system cancels the pledge and returns them to the business listing.<br>
+            1.2 No changes are made to the investor’s balance or the business funding status.
+        </td>
+    </tr>
+</table>
