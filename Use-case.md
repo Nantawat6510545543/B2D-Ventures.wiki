@@ -166,6 +166,20 @@
                 4. The system allows the investor to update personal details and preferences from their account dashboard.
             </td>
         </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th>Use case ID</th>
+            <th>Use case Name</th>
+            <th>Actor</th>
+            <th>Description</th>
+            <th>Basic Flow</th>
+        </tr>
+    </thead>
+    <tbody>
         <tr>
             <td>B2D_C07</td>
             <td>Browse Investment Opportunities</td>
@@ -178,6 +192,20 @@
                 4. Investor sorts the results based on their preferences (e.g., most funded, newest).
             </td>
         </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th>Use case ID</th>
+            <th>Use case Name</th>
+            <th>Actor</th>
+            <th>Description</th>
+            <th>Basic Flow</th>
+        </tr>
+    </thead>
+    <tbody>
         <tr>
             <td>B2D_C08</td>
             <td>Pledge or Invest Funds</td>
@@ -190,6 +218,20 @@
                 4. The system processes the investment and updates the investor’s portfolio and the startup’s funding progress.
             </td>
         </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th>Use case ID</th>
+            <th>Use case Name</th>
+            <th>Actor</th>
+            <th>Description</th>
+            <th>Basic Flow</th>
+        </tr>
+    </thead>
+    <tbody>
         <tr>
             <td>B2D_C09</td>
             <td>Investor Notifications</td>
@@ -201,6 +243,20 @@
                 3. Investor clicks on the notifications to view detailed information or take action.
             </td>
         </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th>Use case ID</th>
+            <th>Use case Name</th>
+            <th>Actor</th>
+            <th>Description</th>
+            <th>Basic Flow</th>
+        </tr>
+    </thead>
+    <tbody>
         <tr>
             <td>B2D_C10</td>
             <td>Investment Performance Dashboard</td>
@@ -212,6 +268,20 @@
                 3. Investor clicks on individual investments to view detailed performance data.
             </td>
         </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th>Use case ID</th>
+            <th>Use case Name</th>
+            <th>Actor</th>
+            <th>Description</th>
+            <th>Basic Flow</th>
+        </tr>
+    </thead>
+    <tbody>
         <tr>
             <td>B2D_C11</td>
             <td>Create and Manage Startup Account</td>
@@ -223,6 +293,20 @@
                 3. Startup founder logs in securely and updates the company's profile and preferences.
             </td>
         </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th>Use case ID</th>
+            <th>Use case Name</th>
+            <th>Actor</th>
+            <th>Description</th>
+            <th>Basic Flow</th>
+        </tr>
+    </thead>
+    <tbody>
         <tr>
             <td>B2D_C12</td>
             <td>Create Detailed Startup Page</td>
@@ -235,6 +319,20 @@
                 4. The system allows the founder to upload images and videos for a more engaging presentation.
             </td>
         </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th>Use case ID</th>
+            <th>Use case Name</th>
+            <th>Actor</th>
+            <th>Description</th>
+            <th>Basic Flow</th>
+        </tr>
+    </thead>
+    <tbody>
         <tr>
             <td>B2D_C13</td>
             <td>Track Fundraising Progress</td>
@@ -246,6 +344,20 @@
                 3. The dashboard includes detailed investor information and allows the founder to monitor individual contributions.
             </td>
         </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th>Use case ID</th>
+            <th>Use case Name</th>
+            <th>Actor</th>
+            <th>Description</th>
+            <th>Basic Flow</th>
+        </tr>
+    </thead>
+    <tbody>
         <tr>
             <td>B2D_C14</td>
             <td>Startup Notifications</td>
@@ -257,6 +369,20 @@
                 3. Founder clicks on the notifications to view investor details or respond to queries.
             </td>
         </tr>
+    </tbody>
+</table>
+
+<table>
+    <thead>
+        <tr>
+            <th>Use case ID</th>
+            <th>Use case Name</th>
+            <th>Actor</th>
+            <th>Description</th>
+            <th>Basic Flow</th>
+        </tr>
+    </thead>
+    <tbody>
         <tr>
             <td>B2D_C15</td>
             <td>Engage with Investors via Discussion Feature</td>
@@ -270,6 +396,7 @@
         </tr>
     </tbody>
 </table>
+
 
 ---
 
