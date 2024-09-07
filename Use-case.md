@@ -546,7 +546,7 @@
     </tr>
     <tr>
         <th>Stakeholder and interests</th>
-        <td colspan="3">Investor, Business Owner, Administrator</td>
+        <td colspan="3">Investor, Business Owner</td>
     </tr>
     <tr>
         <th>Preconditions</th>
@@ -554,7 +554,7 @@
     </tr>
     <tr>
         <th>Postconditions</th>
-        <td colspan="3">Pledge is recorded, investor’s balance is updated, business funding progress is updated, and admin is notified.</td>
+        <td colspan="3">Pledge is recorded, investor’s balance is updated, and business funding progress is updated.</td>
     </tr>
     <tr>
         <th>Description</th>
@@ -584,7 +584,7 @@
             5.1 The system checks the investor’s available funds.<br>
             6.1 The system processes the pledge and updates the investor’s balance.<br>
             7.1 The system updates the business’s funding progress.<br>
-            7.2 The system sends a confirmation notification to the investor and the administrator.
+            7.2 The system sends a confirmation notification to the investor.
         </td>
     </tr>
     <tr>
@@ -598,33 +598,20 @@
     </tr>
     <tr>
         <td>
-            1. The investor enters an invalid pledge amount.<br>
-            2. They revise the amount.<br>
-            3. They confirm the revised pledge.
+            1. The investor enters an invalid pledge amount (e.g., more than available balance or below the minimum required).<br>
+            2. The investor receives a popup message informing them of the invalid amount.<br>
+            3. They revise the pledge amount and click "Confirm".<br>
+            4. They receive a new confirmation message.
         </td>
         <td colspan="2">
-            1.1 The system detects an invalid amount and displays an error.<br>
-            2.1 The system revalidates the revised pledge.<br>
-            3.1 The system processes the revised pledge and updates the business funding progress.
-        </td>
-    </tr>
-    <tr>
-        <th>Alternative Scenario</th>
-        <td colspan="3">Investor cancels the pledge before confirming.</td>
-    </tr>
-    <tr>
-        <th rowspan="2">Alternative Flow</th>
-        <th>Actor</th>
-        <th colspan="2">System</th>
-    </tr>
-    <tr>
-        <td>
-            1. The investor starts the pledge process.<br>
-            2. They decide to cancel before confirming.
-        </td>
-        <td colspan="2">
-            1.1 The system cancels the pledge and returns them to the business listing.<br>
-            1.2 No changes are made to the investor’s balance or the business funding status.
+            1.1 The system detects the invalid pledge amount.<br>
+            1.2 The system displays a popup message: "Invalid pledge amount. Please enter an amount between X and Y, or ensure sufficient funds are available."<br>
+            2.1 The system waits for the investor to correct the amount.<br>
+            3.1 The system revalidates the revised amount.<br>
+            4.1 The system processes the revised pledge.<br>
+            4.2 The system updates the business’s funding progress.<br>
+            4.3 The system sends a confirmation message to the investor.
         </td>
     </tr>
 </table>
+
