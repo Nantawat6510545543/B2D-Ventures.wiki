@@ -143,131 +143,133 @@
     </tr>
 </table>
 
-<thead>
-<tr>
-    <th>Use case ID</th>
-    <th>Use case Name</th>
-    <th>Actor</th>
-    <th>Description</th>
-    <th>Basic Flow</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-    <td>B2D_C06</td>
-    <td>Create and Manage Investor Account</td>
-    <td>Investor</td>
-    <td>Investors create an account and manage their personal details to access the platform and ensure their account is accurate.</td>
-    <td>
-        1. Investor clicks on the "Sign Up" button and provides personal information.<br>
-        2. The system verifies the details and creates an account.<br>
-        3. Investor logs in securely with their credentials.<br>
-        4. The system allows the investor to update personal details and preferences from their account dashboard.
-    </td>
-</tr>
-<tr>
-    <td>B2D_C07</td>
-    <td>Browse Investment Opportunities</td>
-    <td>Investor</td>
-    <td>Investors browse and search through available investment opportunities using various filters.</td>
-    <td>
-        1. Investor logs into the platform.<br>
-        2. The system displays a list of available investment opportunities.<br>
-        3. Investor applies filters (e.g., industry, location, funding stage) to narrow down the options.<br>
-        4. Investor sorts the results based on their preferences (e.g., most funded, newest).
-    </td>
-</tr>
-<tr>
-    <td>B2D_C08</td>
-    <td>Pledge or Invest Funds</td>
-    <td>Investor</td>
-    <td>Investors pledge or invest funds in a startup while understanding any platform fees.</td>
-    <td>
-        1. Investor selects a startup to invest in.<br>
-        2. The system displays the investment details, including a 3% fee.<br>
-        3. Investor enters the amount to invest and confirms the transaction.<br>
-        4. The system processes the investment and updates the investor’s portfolio and the startup’s funding progress.
-    </td>
-</tr>
-<tr>
-    <td>B2D_C09</td>
-    <td>Investor Notifications</td>
-    <td>Investor</td>
-    <td>Investors receive email and real-time platform notifications about investment opportunities, updates, and confirmations.</td>
-    <td>
-        1. The system sends email notifications about new opportunities, transaction confirmations, and updates.<br>
-        2. Investor logs in to the platform and sees real-time notifications.<br>
-        3. Investor clicks on the notifications to view detailed information or take action.
-    </td>
-</tr>
-<tr>
-    <td>B2D_C10</td>
-    <td>Investment Performance Dashboard</td>
-    <td>Investor</td>
-    <td>Investors access a dashboard to track their investments' performance and returns.</td>
-    <td>
-        1. Investor logs into the platform and navigates to their dashboard.<br>
-        2. The system displays a summary of all active investments, including performance metrics and returns.<br>
-        3. Investor clicks on individual investments to view detailed performance data.
-    </td>
-</tr>
-<tr>
-    <td>B2D_C11</td>
-    <td>Create and Manage Startup Account</td>
-    <td>Startup Founder</td>
-    <td>Startup founders securely create an account, log in, and manage their business profile.</td>
-    <td>
-        1. Startup founder clicks on "Sign Up" and provides company information.<br>
-        2. The system verifies the details and creates an account.<br>
-        3. Startup founder logs in securely and updates the company's profile and preferences.
-    </td>
-</tr>
-<tr>
-    <td>B2D_C12</td>
-    <td>Create Detailed Startup Page</td>
-    <td>Startup Founder</td>
-    <td>Startup founders create detailed pages for their business, including descriptions, financials, and multimedia content.</td>
-    <td>
-        1. Startup founder logs into the platform.<br>
-        2. The system prompts the founder to create a detailed page.<br>
-        3. Founder uploads descriptions, team information, financial details, and equity options.<br>
-        4. The system allows the founder to upload images and videos for a more engaging presentation.
-    </td>
-</tr>
-<tr>
-    <td>B2D_C13</td>
-    <td>Track Fundraising Progress</td>
-    <td>Startup Founder</td>
-    <td>Startup founders track their fundraising progress via a dashboard that shows funds raised and investor details.</td>
-    <td>
-        1. Startup founder logs into their account and navigates to the fundraising dashboard.<br>
-        2. The system displays the current amount of funds raised.<br>
-        3. The dashboard includes detailed investor information and allows the founder to monitor individual contributions.
-    </td>
-</tr>
-<tr>
-    <td>B2D_C14</td>
-    <td>Startup Notifications</td>
-    <td>Startup Founder</td>
-    <td>Startup founders receive email and real-time notifications regarding investment activity.</td>
-    <td>
-        1. The system sends email notifications about new investments and other updates.<br>
-        2. Startup founder logs into the platform and sees real-time notifications about new investor activity.<br>
-        3. Founder clicks on the notifications to view investor details or respond to queries.
-    </td>
-</tr>
-<tr>
-    <td>B2D_C15</td>
-    <td>Engage with Investors via Discussion Feature</td>
-    <td>Startup Founder</td>
-    <td>Startup founders engage with investors through a discussion feature to build trust and answer questions.</td>
-    <td>
-        1. Investor initiates a discussion with the startup founder via the platform.<br>
-        2. The system notifies the startup founder of the query.<br>
-        3. The founder responds to the investor through the platform’s discussion interface.
-    </td>
-</tr>
-</tbody>
+<table>
+    <thead>
+        <tr>
+            <th>Use case ID</th>
+            <th>Use case Name</th>
+            <th>Actor</th>
+            <th>Description</th>
+            <th>Basic Flow</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>B2D_C06</td>
+            <td>Create and Manage Investor Account</td>
+            <td>Investor</td>
+            <td>Investors create an account and manage their personal details to access the platform and ensure their account is accurate.</td>
+            <td>
+                1. Investor clicks on the "Sign Up" button and provides personal information.<br>
+                2. The system verifies the details and creates an account.<br>
+                3. Investor logs in securely with their credentials.<br>
+                4. The system allows the investor to update personal details and preferences from their account dashboard.
+            </td>
+        </tr>
+        <tr>
+            <td>B2D_C07</td>
+            <td>Browse Investment Opportunities</td>
+            <td>Investor</td>
+            <td>Investors browse and search through available investment opportunities using various filters.</td>
+            <td>
+                1. Investor logs into the platform.<br>
+                2. The system displays a list of available investment opportunities.<br>
+                3. Investor applies filters (e.g., industry, location, funding stage) to narrow down the options.<br>
+                4. Investor sorts the results based on their preferences (e.g., most funded, newest).
+            </td>
+        </tr>
+        <tr>
+            <td>B2D_C08</td>
+            <td>Pledge or Invest Funds</td>
+            <td>Investor</td>
+            <td>Investors pledge or invest funds in a startup while understanding any platform fees.</td>
+            <td>
+                1. Investor selects a startup to invest in.<br>
+                2. The system displays the investment details, including a 3% fee.<br>
+                3. Investor enters the amount to invest and confirms the transaction.<br>
+                4. The system processes the investment and updates the investor’s portfolio and the startup’s funding progress.
+            </td>
+        </tr>
+        <tr>
+            <td>B2D_C09</td>
+            <td>Investor Notifications</td>
+            <td>Investor</td>
+            <td>Investors receive email and real-time platform notifications about investment opportunities, updates, and confirmations.</td>
+            <td>
+                1. The system sends email notifications about new opportunities, transaction confirmations, and updates.<br>
+                2. Investor logs in to the platform and sees real-time notifications.<br>
+                3. Investor clicks on the notifications to view detailed information or take action.
+            </td>
+        </tr>
+        <tr>
+            <td>B2D_C10</td>
+            <td>Investment Performance Dashboard</td>
+            <td>Investor</td>
+            <td>Investors access a dashboard to track their investments' performance and returns.</td>
+            <td>
+                1. Investor logs into the platform and navigates to their dashboard.<br>
+                2. The system displays a summary of all active investments, including performance metrics and returns.<br>
+                3. Investor clicks on individual investments to view detailed performance data.
+            </td>
+        </tr>
+        <tr>
+            <td>B2D_C11</td>
+            <td>Create and Manage Startup Account</td>
+            <td>Startup Founder</td>
+            <td>Startup founders securely create an account, log in, and manage their business profile.</td>
+            <td>
+                1. Startup founder clicks on "Sign Up" and provides company information.<br>
+                2. The system verifies the details and creates an account.<br>
+                3. Startup founder logs in securely and updates the company's profile and preferences.
+            </td>
+        </tr>
+        <tr>
+            <td>B2D_C12</td>
+            <td>Create Detailed Startup Page</td>
+            <td>Startup Founder</td>
+            <td>Startup founders create detailed pages for their business, including descriptions, financials, and multimedia content.</td>
+            <td>
+                1. Startup founder logs into the platform.<br>
+                2. The system prompts the founder to create a detailed page.<br>
+                3. Founder uploads descriptions, team information, financial details, and equity options.<br>
+                4. The system allows the founder to upload images and videos for a more engaging presentation.
+            </td>
+        </tr>
+        <tr>
+            <td>B2D_C13</td>
+            <td>Track Fundraising Progress</td>
+            <td>Startup Founder</td>
+            <td>Startup founders track their fundraising progress via a dashboard that shows funds raised and investor details.</td>
+            <td>
+                1. Startup founder logs into their account and navigates to the fundraising dashboard.<br>
+                2. The system displays the current amount of funds raised.<br>
+                3. The dashboard includes detailed investor information and allows the founder to monitor individual contributions.
+            </td>
+        </tr>
+        <tr>
+            <td>B2D_C14</td>
+            <td>Startup Notifications</td>
+            <td>Startup Founder</td>
+            <td>Startup founders receive email and real-time notifications regarding investment activity.</td>
+            <td>
+                1. The system sends email notifications about new investments and other updates.<br>
+                2. Startup founder logs into the platform and sees real-time notifications about new investor activity.<br>
+                3. Founder clicks on the notifications to view investor details or respond to queries.
+            </td>
+        </tr>
+        <tr>
+            <td>B2D_C15</td>
+            <td>Engage with Investors via Discussion Feature</td>
+            <td>Startup Founder</td>
+            <td>Startup founders engage with investors through a discussion feature to build trust and answer questions.</td>
+            <td>
+                1. Investor initiates a discussion with the startup founder via the platform.<br>
+                2. The system notifies the startup founder of the query.<br>
+                3. The founder responds to the investor through the platform’s discussion interface.
+            </td>
+        </tr>
+    </tbody>
+</table>
 
 ---
 
