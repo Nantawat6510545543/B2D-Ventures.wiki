@@ -34,34 +34,6 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>B2D_C02</td>
-        <th>Use case Name</th>
-        <td>Pledge Funds</td>
-    </tr>
-    <tr>
-        <th>Actor</th>
-        <td colspan="3">Investor</td>
-    </tr>
-    <tr>
-        <th>Description</th>
-        <td colspan="3">Investors pledge funds to a business they are interested in.</td>
-    </tr>
-    <tr>
-        <th>Basic Flow</th>
-        <td colspan="3">
-            <ol>
-                <li>Investors select the business they want to support.</li>
-                <li>The system displays the funding options.</li>
-                <li>Investors enter the amount they wish to pledge and confirm the transaction.</li>
-                <li>The system processes the pledge and updates the funding progress of the business.</li>
-            </ol>
-        </td>
-    </tr>
-</table>
-
-<table>
-    <tr>
-        <th>Use case ID</th>
         <td>B2D_C03</td>
         <th>Use case Name</th>
         <td>Manage Investments</td>
