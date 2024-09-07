@@ -170,32 +170,6 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>B2D_C08</td>
-        <th>Use case Name</th>
-        <td>Pledge or Invest Funds</td>
-    </tr>
-    <tr>
-        <th>Actor</th>
-        <td colspan="3">Investor</td>
-    </tr>
-    <tr>
-        <th>Description</th>
-        <td colspan="3">Investors pledge or invest funds in a startup while understanding any platform fees.</td>
-    </tr>
-    <tr>
-        <th>Basic Flow</th>
-        <td colspan="3">
-            1. Investor selects a startup to invest in.<br>
-            2. The system displays the investment details, including a 3% fee.<br>
-            3. Investor enters the amount to invest and confirms the transaction.<br>
-            4. The system processes the investment and updates the investor’s portfolio and the startup’s funding progress.
-        </td>
-    </tr>
-</table>
-
-<table>
-    <tr>
-        <th>Use case ID</th>
         <td>B2D_C09</td>
         <th>Use case Name</th>
         <td>Investor Notifications</td>
