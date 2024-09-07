@@ -482,9 +482,9 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>B2D_C02</td>
+        <td>B2D_C08</td>
         <th>Use case Name</th>
-        <td>Pledge Funds</td>
+        <td>Pledge or Invest Funds</td>
     </tr>
     <tr>
         <th>Primary Actor</th>
@@ -492,19 +492,19 @@
     </tr>
     <tr>
         <th>Stakeholder and interests</th>
-        <td colspan="3">Investor, Business Owner</td>
+        <td colspan="3">Investor, Business Owner, Platform Owner</td>
     </tr>
     <tr>
         <th>Preconditions</th>
-        <td colspan="3">Investor must be logged in and have completed KYC verification. The business must have an active funding campaign.</td>
+        <td colspan="3">The investor must be logged in, have a verified account, and have sufficient funds in their account. The startup must have an active fundraising campaign.</td>
     </tr>
     <tr>
         <th>Postconditions</th>
-        <td colspan="3">Pledge is recorded, investor’s balance is updated, and business funding progress is updated.</td>
+        <td colspan="3">The investment is processed, the startup’s funding progress is updated, and the investor’s portfolio reflects the new investment, including any platform fees.</td>
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan="3">An investor pledges funds to a business that they are interested in. The pledge process involves selecting a business, entering the pledge amount, and confirming the transaction.</td>
+        <td colspan="3">An investor pledges or invests funds in a startup while understanding platform fees (such as a 3% fee). The process involves selecting a startup, reviewing the investment details, entering the amount to invest, and confirming the transaction.</td>
     </tr>
     <tr>
         <th rowspan="2">Basic Flow</th>
@@ -514,28 +514,28 @@
     <tr>
         <td>
             1. The investor navigates to the funding section.<br>
-            2. They select the business they want to invest in.<br>
-            3. They click the "Pledge Funds" button.<br>
-            4. They enter the pledge amount or select a funding tier.<br>
-            5. They click the "Next" button to proceed.<br>
-            6. They review and confirm the pledge.<br>
-            7. They receive a confirmation message.<br>
-            8. They can view the pledge in the "My Investments" section.
+            2. They select the startup they wish to invest in.<br>
+            3. They click the "Pledge or Invest Funds" button.<br>
+            4. They review the investment details, including any platform fees (e.g., 3%).<br>
+            5. They enter the amount they wish to pledge or invest.<br>
+            6. They confirm the transaction.<br>
+            7. They receive a confirmation message.
         </td>
         <td colspan="2">
-            1.1 The system displays a list of businesses raising capital.<br>
-            2.1 The system shows detailed business information.<br>
-            3.1 The system displays a pledge form.<br>
-            4.1 The system validates the pledge amount.<br>
-            5.1 The system checks the investor’s available funds.<br>
-            6.1 The system processes the pledge and updates the investor’s balance.<br>
-            7.1 The system updates the business’s funding progress.<br>
-            7.2 The system sends a confirmation notification to the investor.
+            1.1 The system displays a list of startups seeking investment.<br>
+            2.1 The system shows detailed information about the selected startup.<br>
+            3.1 The system displays the pledge/invest form.<br>
+            4.1 The system calculates and displays the platform fee (e.g., 3% of the investment amount).<br>
+            5.1 The system validates the investment amount and checks for sufficient funds.<br>
+            6.1 The system processes the investment and updates the investor’s balance.<br>
+            6.2 The system updates the startup’s funding progress.<br>
+            7.1 The system sends a confirmation notification to the investor.<br>
+            7.2 The system updates the investor’s portfolio to include the new investment.
         </td>
     </tr>
     <tr>
         <th>Alternative Scenario</th>
-        <td colspan="3">An investor tries to pledge more than their available funds or below the minimum requirement.</td>
+        <td colspan="3">The investor tries to pledge more than their available balance or below the minimum investment amount.</td>
     </tr>
     <tr>
         <th rowspan="2">Alternative Flow</th>
@@ -544,20 +544,22 @@
     </tr>
     <tr>
         <td>
-            1. The investor enters an invalid pledge amount (e.g., more than available balance or below the minimum required).<br>
-            2. The investor receives a popup message informing them of the invalid amount.<br>
-            3. They revise the pledge amount and click "Confirm".<br>
-            4. They receive a new confirmation message.
+            1. The investor enters an invalid investment amount.<br>
+            2. They receive a popup message informing them of the invalid amount and the required correction.<br>
+            3. They revise the investment amount.<br>
+            4. They click the "Confirm" button again.<br>
+            5. They receive a new confirmation message.
         </td>
         <td colspan="2">
-            1.1 The system detects the invalid pledge amount.<br>
-            1.2 The system displays a popup message: "Invalid pledge amount. Please enter an amount between X and Y, or ensure sufficient funds are available."<br>
-            2.1 The system waits for the investor to correct the amount.<br>
-            3.1 The system revalidates the revised amount.<br>
-            4.1 The system processes the revised pledge.<br>
-            4.2 The system updates the business’s funding progress.<br>
-            4.3 The system sends a confirmation message to the investor.
+            1.1 The system detects that the investment amount is invalid (e.g., below the minimum required or higher than the available balance).<br>
+            2.1 The system displays a popup message: "Invalid investment amount. Please enter an amount between X and Y, or ensure sufficient funds are available."<br>
+            3.1 The system waits for the investor to correct the amount.<br>
+            4.1 The system revalidates the revised amount.<br>
+            5.1 The system processes the corrected investment and updates the startup’s funding progress.<br>
+            5.2 The system sends a new confirmation notification to the investor.<br>
+            5.3 The system updates the investor’s portfolio to reflect the correct investment.
         </td>
     </tr>
 </table>
+
 
