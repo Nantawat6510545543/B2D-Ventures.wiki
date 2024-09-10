@@ -118,32 +118,6 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>B2D_C06</td>
-        <th>Use case Name</th>
-        <td>Create and Manage Investor Account</td>
-    </tr>
-    <tr>
-        <th>Actor</th>
-        <td colspan="3">Investor</td>
-    </tr>
-    <tr>
-        <th>Description</th>
-        <td colspan="3">Investors create an account and manage their personal details to access the platform and ensure their account is accurate.</td>
-    </tr>
-    <tr>
-        <th>Basic Flow</th>
-        <td colspan="3">
-            1. Investor clicks on the "Sign Up" button and provides personal information.<br>
-            2. The system verifies the details and creates an account.<br>
-            3. Investor logs in securely with their credentials.<br>
-            4. The system allows the investor to update personal details and preferences from their account dashboard.
-        </td>
-    </tr>
-</table>
-
-<table>
-    <tr>
-        <th>Use case ID</th>
         <td>B2D_C07</td>
         <th>Use case Name</th>
         <td>Browse Investment Opportunities</td>
@@ -263,6 +237,32 @@
             1. Startup founder clicks on "Sign Up" and provides company information.<br>
             2. The system verifies the details and creates an account.<br>
             3. Startup founder logs in securely and updates the company's profile and preferences.
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th>Use case ID</th>
+        <td>B2D_C12</td>
+        <th>Use case Name</th>
+        <td>Create and Manage Investor Account</td>
+    </tr>
+    <tr>
+        <th>Actor</th>
+        <td colspan="3">Investor</td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td colspan="3">Investors create an account and manage their personal details to access the platform and ensure their account is accurate.</td>
+    </tr>
+    <tr>
+        <th>Basic Flow</th>
+        <td colspan="3">
+            1. Investor clicks on the "Sign Up" button and provides personal information.<br>
+            2. The system verifies the details and creates an account.<br>
+            3. Investor logs in securely with their credentials.<br>
+            4. The system allows the investor to update personal details and preferences from their account dashboard.
         </td>
     </tr>
 </table>
