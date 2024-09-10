@@ -219,57 +219,6 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>B2D_C11</td>
-        <th>Use case Name</th>
-        <td>Create and Manage Startup Account</td>
-    </tr>
-    <tr>
-        <th>Actor</th>
-        <td colspan="3">Startup Founder</td>
-    </tr>
-    <tr>
-        <th>Description</th>
-        <td colspan="3">Startup founders securely create an account, log in, and manage their Startup profile.</td>
-    </tr>
-    <tr>
-        <th>Basic Flow</th>
-        <td colspan="3">
-            1. Startup founder clicks on "Sign Up" and provides company information.<br>
-            2. The system verifies the details and creates an account.<br>
-            3. Startup founder logs in securely and updates the company's profile and preferences.
-        </td>
-    </tr>
-</table>
-
-<table>
-    <tr>
-        <th>Use case ID</th>
-        <td>B2D_C12</td>
-        <th>Use case Name</th>
-        <td>Create and Manage Investor Account</td>
-    </tr>
-    <tr>
-        <th>Actor</th>
-        <td colspan="3">Investor</td>
-    </tr>
-    <tr>
-        <th>Description</th>
-        <td colspan="3">Investors create an account and manage their personal details to access the platform and ensure their account is accurate.</td>
-    </tr>
-    <tr>
-        <th>Basic Flow</th>
-        <td colspan="3">
-            1. Investor clicks on the "Sign Up" button and provides personal information.<br>
-            2. The system verifies the details and creates an account.<br>
-            3. Investor logs in securely with their credentials.<br>
-            4. The system allows the investor to update personal details and preferences from their account dashboard.
-        </td>
-    </tr>
-</table>
-
-<table>
-    <tr>
-        <th>Use case ID</th>
         <td>B2D_C13</td>
         <th>Use case Name</th>
         <td>Track Fundraising Progress</td>
@@ -372,6 +321,60 @@
         <td colspan="2">
             4. The system finds the startup name by the investor's key but finds nothing.<br>
             5. The system sends a message to tell the investor that there is no startup available.
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th>Use case ID</th>
+        <td>B2D_B02</td>
+        <th>Use case Name</th>
+        <td>Create and Manage User Account</td>
+    </tr>
+    <tr>
+        <th>Actor</th>
+        <td colspan="3">User (Startup Founder or Investor)</td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td colspan="3">Users create an account by selecting either Startup Founder or Investor role and manage their respective profiles.</td>
+    </tr>
+    <tr>
+        <th rowspan="2">Basic Flow</th>
+        <th>Actor</th>
+        <th colspan="2">System</th>
+    </tr>
+    <tr>
+        <td>
+            1. User clicks on "Sign Up" and selects either "Startup Founder" or "Investor".<br>
+            2. User provides the required information based on their role.<br>
+            3. User clicks the submit button.
+        </td>
+        <td colspan="2">
+            4. The system verifies the details and creates an account.<br>
+            5. The system allows the user to log in securely.<br>
+            6. The system allows the user to manage and update their profile and preferences.
+        </td>
+    </tr>
+    <tr>
+        <th>Alternative Scenario</th>
+        <td colspan="3">User provides incorrect or incomplete information.</td>
+    </tr>
+    <tr>
+        <th rowspan="2">Alternative Flow</th>
+        <th>Actor</th>
+        <th colspan="2">System</th>
+    </tr>
+    <tr>
+        <td>
+            1. User clicks on "Sign Up" and selects either "Startup Founder" or "Investor".<br>
+            2. User provides the required information.<br>
+            3. User clicks the submit button.
+        </td>
+        <td colspan="2">
+            4. The system detects missing or incorrect information.<br>
+            5. The system prompts the user to correct the information and resubmit.
         </td>
     </tr>
 </table>
