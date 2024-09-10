@@ -381,7 +381,7 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>ACT05</td>
+        <td>B2D_F01</td>
         <th>Use case Name</th>
         <td>Create Startup</td>
     </tr>
@@ -456,7 +456,7 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>B2D_C08</td>
+        <td>B2D_F02</td>
         <th>Use case Name</th>
         <td>Pledge or Invest Funds</td>
     </tr>
