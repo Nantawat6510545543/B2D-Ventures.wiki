@@ -170,6 +170,31 @@
 <table>
     <tr>
         <th>Use case ID</th>
+        <td>B2D_C08</td>
+        <th>Use case Name</th>
+        <td>Startup Notifications</td>
+    </tr>
+    <tr>
+        <th>Actor</th>
+        <td colspan="3">Startup Founder</td>
+    </tr>
+    <tr>
+        <th>Description</th>
+        <td colspan="3">Startup founders receive email and real-time notifications regarding investment activity.</td>
+    </tr>
+    <tr>
+        <th>Basic Flow</th>
+        <td colspan="3">
+            1. The system sends email notifications about new investments and other updates.<br>
+            2. Startup founder logs into the platform and sees real-time notifications about new investor activity.<br>
+            3. Founder clicks on the notifications to view investor details or respond to queries.
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th>Use case ID</th>
         <td>B2D_C09</td>
         <th>Use case Name</th>
         <td>Investor Notifications</td>
@@ -267,30 +292,7 @@
     </tr>
 </table>
 
-<table>
-    <tr>
-        <th>Use case ID</th>
-        <td>B2D_C14</td>
-        <th>Use case Name</th>
-        <td>Startup Notifications</td>
-    </tr>
-    <tr>
-        <th>Actor</th>
-        <td colspan="3">Startup Founder</td>
-    </tr>
-    <tr>
-        <th>Description</th>
-        <td colspan="3">Startup founders receive email and real-time notifications regarding investment activity.</td>
-    </tr>
-    <tr>
-        <th>Basic Flow</th>
-        <td colspan="3">
-            1. The system sends email notifications about new investments and other updates.<br>
-            2. Startup founder logs into the platform and sees real-time notifications about new investor activity.<br>
-            3. Founder clicks on the notifications to view investor details or respond to queries.
-        </td>
-    </tr>
-</table>
+
 
 <table>
     <tr>
