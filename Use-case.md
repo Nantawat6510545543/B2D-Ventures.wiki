@@ -144,56 +144,6 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>B2D_C08</td>
-        <th>Use case Name</th>
-        <td>Startup Notifications</td>
-    </tr>
-    <tr>
-        <th>Actor</th>
-        <td colspan="3">Startup Founder</td>
-    </tr>
-    <tr>
-        <th>Description</th>
-        <td colspan="3">Startup founders receive email and real-time notifications regarding investment activity.</td>
-    </tr>
-    <tr>
-        <th>Basic Flow</th>
-        <td colspan="3">
-            1. The system sends email notifications about new investments and other updates.<br>
-            2. Startup founder logs into the platform and sees real-time notifications about new investor activity.<br>
-            3. Founder clicks on the notifications to view investor details or respond to queries.
-        </td>
-    </tr>
-</table>
-
-<table>
-    <tr>
-        <th>Use case ID</th>
-        <td>B2D_C09</td>
-        <th>Use case Name</th>
-        <td>Investor Notifications</td>
-    </tr>
-    <tr>
-        <th>Actor</th>
-        <td colspan="3">Investor</td>
-    </tr>
-    <tr>
-        <th>Description</th>
-        <td colspan="3">Investors receive email and real-time platform notifications about investment opportunities, updates, and confirmations.</td>
-    </tr>
-    <tr>
-        <th>Basic Flow</th>
-        <td colspan="3">
-            1. The system sends email notifications about new opportunities, transaction confirmations, and updates.<br>
-            2. Investor logs in to the platform and sees real-time notifications.<br>
-            3. Investor clicks on the notifications to view detailed information or take action.
-        </td>
-    </tr>
-</table>
-
-<table>
-    <tr>
-        <th>Use case ID</th>
         <td>B2D_C10</td>
         <th>Use case Name</th>
         <td>Investment Performance Dashboard</td>
