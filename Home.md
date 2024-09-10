@@ -17,7 +17,7 @@ This is a wiki containing documentation for B2D-Ventures web application project
 
 * [[Project Model]]
 
-* [Presentation Slide](https://www.canva.com/design/DAFv6ylFL-4/kFbMOuDSBYJjyXn7nF_erA/edit?utm_content=DAFv6ylFL-4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+* [Presentation Slide]()
 
 ## Iteration Plans
 
