@@ -245,32 +245,6 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>B2D_C12</td>
-        <th>Use case Name</th>
-        <td>Create Detailed Startup Page</td>
-    </tr>
-    <tr>
-        <th>Actor</th>
-        <td colspan="3">Startup Founder</td>
-    </tr>
-    <tr>
-        <th>Description</th>
-        <td colspan="3">Startup founders create detailed pages for their business, including descriptions, financials, and multimedia content.</td>
-    </tr>
-    <tr>
-        <th>Basic Flow</th>
-        <td colspan="3">
-            1. Startup founder logs into the platform.<br>
-            2. The system prompts the founder to create a detailed page.<br>
-            3. Founder uploads descriptions, team information, financial details, and equity options.<br>
-            4. The system allows the founder to upload images and videos for a more engaging presentation.
-        </td>
-    </tr>
-</table>
-
-<table>
-    <tr>
-        <th>Use case ID</th>
         <td>B2D_C13</td>
         <th>Use case Name</th>
         <td>Track Fundraising Progress</td>
@@ -409,7 +383,7 @@
         <th>Use case ID</th>
         <td>ACT05</td>
         <th>Use case Name</th>
-        <td>Create Business</td>
+        <td>Create Startup</td>
     </tr>
     <tr>
         <th>Primary Actor</th>
