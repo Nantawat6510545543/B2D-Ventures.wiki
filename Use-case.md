@@ -391,7 +391,7 @@
     </tr>
     <tr>
         <th>Stakeholder and interests</th>
-        <td colspan="3">Startup Founder, Administrator</td>
+        <td colspan="3">Startup Founder</td>
     </tr>
     <tr>
         <th>Preconditions</th>
@@ -399,11 +399,11 @@
     </tr>
     <tr>
         <th>Postconditions</th>
-        <td colspan="3">Startup Founder should be created and saved in the database, pending admin approval.</td>
+        <td colspan="3">Startup Founder should be created and saved in the database.</td>
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan="3">A Startup Founder creates a startup, which must be approved by an admin.</td>
+        <td colspan="3">A Startup Founder creates a startup, which is immediately active after creation.</td>
     </tr>
     <tr>
         <th rowspan="2">Basic Flow</th>
@@ -420,9 +420,7 @@
             1.1 The system sends them to create a startup page.<br>
             1.2 The system shows the information fields that they need to fill.<br>
             3.1 The system saves the startup into the database.<br>
-            3.2 The system notifies the admin for approval.<br>
-            3.3 The admin reviews and approves the startup.<br>
-            3.4 The system makes the startup live and sends a confirmation message to the startup Owner.
+            3.2 The system makes the startup live and sends a confirmation message to the startup Owner.
         </td>
     </tr>
     <tr>
@@ -446,9 +444,8 @@
             1.1 The system sends them to create a startup page.<br>
             1.2 The system shows the information fields that they need to fill.<br>
             3.1 The system denies the creation and sends a message to inform them to fill in the field.<br>
-            5.1 The system saves the startup into the database, pending admin approval.<br>
-            5.2 The admin reviews and approves the startup .<br>
-            5.3 The system makes the startup live and sends a confirmation message to the startup Owner.
+            5.1 The system saves the startup into the database.<br>
+            5.2 The system makes the startup live and sends a confirmation message to the startup Owner.
         </td>
     </tr>
 </table>
