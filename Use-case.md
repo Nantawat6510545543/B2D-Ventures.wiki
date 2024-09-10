@@ -118,32 +118,6 @@
 <table>
     <tr>
         <th>Use case ID</th>
-        <td>B2D_C07</td>
-        <th>Use case Name</th>
-        <td>Browse Investment Opportunities</td>
-    </tr>
-    <tr>
-        <th>Actor</th>
-        <td colspan="3">Investor</td>
-    </tr>
-    <tr>
-        <th>Description</th>
-        <td colspan="3">Investors browse and search through available investment opportunities using various filters.</td>
-    </tr>
-    <tr>
-        <th>Basic Flow</th>
-        <td colspan="3">
-            1. Investor logs into the platform.<br>
-            2. The system displays a list of available investment opportunities.<br>
-            3. Investor applies filters (e.g., industry, location, funding stage) to narrow down the options.<br>
-            4. Investor sorts the results based on their preferences (e.g., most funded, newest).
-        </td>
-    </tr>
-</table>
-
-<table>
-    <tr>
-        <th>Use case ID</th>
         <td>B2D_C10</td>
         <th>Use case Name</th>
         <td>Investment Performance Dashboard</td>
