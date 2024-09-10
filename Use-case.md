@@ -1,7 +1,6 @@
 # Use case diagram
 
-![Use case diagram](https://github.com/user-attachments/assets/be161b60-d81d-437e-9d42-27264ae388e4)
-
+![Use case diagram](https://github.com/user-attachments/assets/e9f0d393-24b0-45c0-98d2-38c41cfe4f8e)
 
 # Use Cases Overview
 
