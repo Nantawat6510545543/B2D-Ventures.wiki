@@ -11,7 +11,7 @@
         <th>Use case ID</th>
         <td>B2D_C01</td>
         <th>Use case Name</th>
-        <td>View Business Details</td>
+        <td>View Startup Details</td>
     </tr>
     <tr>
         <th>Actor</th>
@@ -19,13 +19,13 @@
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan="3">Investor view the details of a business for useful information. </td>
+        <td colspan="3">Investor view the details of a startup for useful information. </td>
     </tr>
     <tr>
         <th>Basic Flow</th>
         <td colspan="3">
-            1.Investors click the View Details button on the business in which they are interested. <br>
-            2.The system sends them to the detail page of that business. <br>
+            1.Investors click the View Details button on the startup in which they are interested. <br>
+            2.The system sends them to the detail page of that startup. <br>
             3.The investors view the details.
         </td>
     </tr>
@@ -68,19 +68,19 @@
     </tr>
     <tr>
         <th>Actor</th>
-        <td colspan="3">Business Owner</td>
+        <td colspan="3">Startup Founder</td>
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan="3">Business owners track the progress of funding for their business.</td>
+        <td colspan="3">Startup Founder track the progress of funding for their startup.</td>
     </tr>
     <tr>
         <th>Basic Flow</th>
         <td colspan="3">
             <ol>
-                <li>Business owners log into their account.</li>
-                <li>The system displays the current funding status of their business.</li>
-                <li>Business owners view detailed progress reports, including pledges received and remaining targets.</li>
+                <li>Startup owners log into their account.</li>
+                <li>The system displays the current funding status of their startup.</li>
+                <li>Startup owners view detailed progress reports, including pledges received and remaining targets.</li>
                 <li>The system provides insights and recommendations for achieving funding goals.</li>
             </ol>
         </td>
@@ -230,7 +230,7 @@
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan="3">Startup founders securely create an account, log in, and manage their business profile.</td>
+        <td colspan="3">Startup founders securely create an account, log in, and manage their Startup profile.</td>
     </tr>
     <tr>
         <th>Basic Flow</th>
@@ -334,7 +334,7 @@
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan="3">Investors search for a specific business.</td>
+        <td colspan="3">Investors search for a specific startup.</td>
     </tr>
     <tr>
         <th rowspan="2">Basic Flow</th>
@@ -344,17 +344,17 @@
     <tr>
         <td>
             1. The investor clicks the search criteria box and selects the title.<br>
-            2. The investor clicks the search box and types the name of the business.<br>
+            2. The investor clicks the search box and types the name of the startup.<br>
             3. The investor clicks the submit button.
         </td>
         <td colspan="2">
-            4. The system finds the business name using the investor's key.<br>
-            5. The system sends all the businesses that match the name to the main page.
+            4. The system finds the startup name using the investor's key.<br>
+            5. The system sends all the startups that match the name to the main page.
         </td>
     </tr>
     <tr>
         <th>Alternative Scenario</th>
-        <td colspan="3">Investors search for a business that does not exist or is not yet published.</td>
+        <td colspan="3">Investors search for a startup that does not exist or is not yet published.</td>
     </tr>
     <tr>
         <th rowspan="2">Alternative Flow</th>
@@ -364,12 +364,12 @@
     <tr>
         <td>
             1. The investor clicks the search criteria box and selects the title.<br>
-            2. The investor clicks the search box and types the name of the business.<br>
+            2. The investor clicks the search box and types the name of the startup.<br>
             3. The investor clicks the submit button.
         </td>
         <td colspan="2">
-            4. The system finds the business name by the investor's key but finds nothing.<br>
-            5. The system sends a message to tell the investor that there is no business available.
+            4. The system finds the startup name by the investor's key but finds nothing.<br>
+            5. The system sends a message to tell the investor that there is no startup available.
         </td>
     </tr>
 </table>
@@ -387,23 +387,23 @@
     </tr>
     <tr>
         <th>Primary Actor</th>
-        <td colspan="3">Business Owner</td>
+        <td colspan="3">Startup Founder</td>
     </tr>
     <tr>
         <th>Stakeholder and interests</th>
-        <td colspan="3">Business Owner, Administrator</td>
+        <td colspan="3">Startup Founder, Administrator</td>
     </tr>
     <tr>
         <th>Preconditions</th>
-        <td colspan="3">Business Owner must Log-In.</td>
+        <td colspan="3">Startup Founder must Log-In.</td>
     </tr>
     <tr>
         <th>Postconditions</th>
-        <td colspan="3">Business should be created and saved in the database, pending admin approval.</td>
+        <td colspan="3">Startup Founder should be created and saved in the database, pending admin approval.</td>
     </tr>
     <tr>
         <th>Description</th>
-        <td colspan="3">A Business Owner creates a business, which must be approved by an admin.</td>
+        <td colspan="3">A Startup Founder creates a startup, which must be approved by an admin.</td>
     </tr>
     <tr>
         <th rowspan="2">Basic Flow</th>
@@ -412,22 +412,22 @@
     </tr>
     <tr>
         <td>
-            1. They click the Create New Business button.<br>
-            2. They fill in the business details, including a picture and selecting tags.<br>
+            1. They click the Create New Startup button.<br>
+            2. They fill in the startup details, including a picture and selecting tags.<br>
             3. They click the create button.
         </td>
         <td colspan="2">
-            1.1 The system sends them to create a business page.<br>
+            1.1 The system sends them to create a startup page.<br>
             1.2 The system shows the information fields that they need to fill.<br>
-            3.1 The system saves the business into the database.<br>
+            3.1 The system saves the startup into the database.<br>
             3.2 The system notifies the admin for approval.<br>
-            3.3 The admin reviews and approves the business.<br>
-            3.4 The system makes the business live and sends a confirmation message to the Business Owner.
+            3.3 The admin reviews and approves the startup.<br>
+            3.4 The system makes the startup live and sends a confirmation message to the startup Owner.
         </td>
     </tr>
     <tr>
         <th>Alternative Scenario</th>
-        <td colspan="3">A Business Owner creates a business but forgets to fill in some important information.</td>
+        <td colspan="3">A startup Owner creates a startup but forgets to fill in some important information.</td>
     </tr>
     <tr>
         <th rowspan="2">Alternative Flow</th>
@@ -436,19 +436,19 @@
     </tr>
     <tr>
         <td>
-            1. They click the Create New Business button.<br>
-            2. They fill in the business details, including a picture and selecting tags, but forget to put the owner of the team members.<br>
+            1. They click the Create New Startup button.<br>
+            2. They fill in the startup details, including a picture and selecting tags, but forget to put the owner of the team members.<br>
             3. They click the create button.<br>
             4. They go back and fill in the owner field.<br>
             5. They click the create button again.
         </td>
         <td colspan="2">
-            1.1 The system sends them to create a business page.<br>
+            1.1 The system sends them to create a startup page.<br>
             1.2 The system shows the information fields that they need to fill.<br>
             3.1 The system denies the creation and sends a message to inform them to fill in the field.<br>
-            5.1 The system saves the business into the database, pending admin approval.<br>
-            5.2 The admin reviews and approves the business.<br>
-            5.3 The system makes the business live and sends a confirmation message to the Business Owner.
+            5.1 The system saves the startup into the database, pending admin approval.<br>
+            5.2 The admin reviews and approves the startup .<br>
+            5.3 The system makes the startup live and sends a confirmation message to the startup Owner.
         </td>
     </tr>
 </table>
@@ -466,7 +466,7 @@
     </tr>
     <tr>
         <th>Stakeholder and interests</th>
-        <td colspan="3">Investor, Business Owner, Platform Owner</td>
+        <td colspan="3">Investor, Startup Founder, Platform Owner</td>
     </tr>
     <tr>
         <th>Preconditions</th>
