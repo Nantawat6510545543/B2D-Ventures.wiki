@@ -437,7 +437,7 @@
     <tr>
         <td>
             1. They click the Create New Business button.<br>
-            2. They fill in the business details, including a picture and selecting tags, but forget to put the owner of the business.<br>
+            2. They fill in the business details, including a picture and selecting tags, but forget to put the owner of the team members.<br>
             3. They click the create button.<br>
             4. They go back and fill in the owner field.<br>
             5. They click the create button again.
