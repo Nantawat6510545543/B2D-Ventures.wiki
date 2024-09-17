@@ -1,3 +1,3 @@
 # Design Model
 
-![Blank diagram (1)](https://github.com/user-attachments/assets/9a641104-008d-4530-b16a-9e60fe0cb0da)
+![Blank diagram (1)](https://github.com/user-attachments/assets/4c14c816-49b9-4225-8d0e-ac5cd36c1fe2)
