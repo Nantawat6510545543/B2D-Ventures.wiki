@@ -13,6 +13,8 @@ This is a wiki containing documentation for B2D-Ventures web application project
 
 * [[Requirements]]
 
+* [[Sequence Diagram]]
+
 * [[Development Plan]]
 
 * [[Project Model]]
